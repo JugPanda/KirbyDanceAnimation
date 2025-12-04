@@ -1,0 +1,17 @@
+// Java Notes
+
+// 4/29/24 - 4/30/24
+// Is it bad to use only static methods in a Java program if it seems the situation calls for it? (https://www.quora.com/Is-it-bad-to-use-only-static-methods-in-a-Java-program-if-it-seems-the-situation-calls-for-it)
+// Can a Java class with a Function field be considered Immutable? (https://stackoverflow.com/questions/51829969/can-a-java-class-with-a-function-field-be-considered-immutable)
+// static Keyword in Java (https://www.geeksforgeeks.org/static-keyword-java/)
+// Static in Java Tutorial #75 (https://www.youtube.com/watch?v=yn9cDLVr_wk)
+// Static Method In Java Tutorial #76 (https://www.youtube.com/watch?v=xKZ3sMimQYM)
+// Java Graphics2D drawRect throw "sg2d.loops" is null (https://stackoverflow.com/questions/74589009/java-graphics2d-drawrect-throw-sg2d-loops-is-null)
+// JDK Bug System (https://bugs.openjdk.org/secure/ReleaseNote.jspa?projectId=10100&version=11815)
+// Java - Is it a bad idea to have fully static classes? (https://softwareengineering.stackexchange.com/questions/369191/java-is-it-a-bad-idea-to-have-fully-static-classes)
+
+// 5/1/24
+// How to Play Music Using Java (Simple) (https://www.youtube.com/watch?v=wJO_cq5XeSA)
+// FreeConvert (https://www.freeconvert.com/m4a-to-wav/download)
+// How to play an Audio file using Java (https://www.geeksforgeeks.org/play-audio-file-using-java/)
+// Next, add animation to Kirby body parts
